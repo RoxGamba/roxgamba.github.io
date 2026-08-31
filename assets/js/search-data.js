@@ -30,7 +30,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-visit-at-aei",
+        },{id: "post-prd-reviewer-excellence-award",
+        
+          title: "PRD Reviewer Excellence Award",
+        
+        description: "2026 PRD Reviewer Excellence Award",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/award/";
+          
+        },
+      },{id: "post-visit-at-aei",
         
           title: "Visit at AEI",
         
