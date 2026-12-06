@@ -1,17 +1,17 @@
 {
   "basics": {
     "name": "Rossella Gamba",
-    "label": "N3AS Fellow",
+    "label": "Postdoc",
     "image": "",
-    "email": "rgamba@berkeley.edu",
+    "email": "rossella.gamba@sns.it",
     "url": "https://roxgamba.github.io",
-    "summary": "Postdoc at PSU and UC Berkeley.",
+    "summary": "Postdoc at Scuola Normale Superiore",
     "location": {
-      "address": "305 Whitmore Lab",
-      "postalCode": "PA 16802",
-      "city": "State College",
-      "countryCode": "US",
-      "region": "Pennsylvania"
+      "address": "Piazza dei Cavalieri 7",
+      "postalCode": "56126",
+      "city": "Pisa",
+      "countryCode": "IT",
+      "region": "Tuscany"
     },
     "profiles": [
       {
@@ -23,10 +23,18 @@
   },
   "work": [
     {
+      "name": "Postdoc",
+      "position": "Postdoctoral Researcher",
+      "startDate": "2026-12-01",
+      "endDate": "2028-11-31",
+      "summary": "Postdoctoral researcher at Scuola Normale Superiore.",
+      "highlights": ["Relativity", "Gravitational Waves"]
+    },
+    {
       "name": "N3AS fellow",
       "position": "Postdoctoral Researcher",
       "startDate": "2023-11-01",
-      "endDate": "Present",
+      "endDate": "2026-10-31",
       "summary": "Postdoctoral researcher at Penn State University and UC Berkeley, working on modeling gravitational wave signals from compact binaries.",
       "highlights": ["Relativity", "Gravitational Waves", "Numerical Relativity"]
     }
@@ -43,6 +51,13 @@
     }
   ],
   "awards": [
+    {
+      "title": "PRD Reviewer Excellence Award",
+      "date": "2026",
+      "awarder": "APS",
+      "url": "https://promo.aps.org/Reviewer-Excellence",
+      "summary": "Prize for reviewers who have recently made exceptional contributions that are instrumental to peer review at the Physical Review journals."
+    },	  
     {
       "title": "Rohde & Schwarz PhD Prize in Theoretical Physics",
       "date": "2024",

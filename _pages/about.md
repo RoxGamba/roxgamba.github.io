@@ -9,9 +9,9 @@ profile:
   image: pfp.jpg
   image_circular: true # crops the image to make it circular
   address: >
-    <p>N3AS centre, Physics South </p>
-    <p>Leconte Hall, University of California, Berkeley</p>
-    <p>CA 94720, USA</p>
+    <p>Scuola Normale Superiore </p>
+    <p>Piazza dei Cavalieri 7, Pisa</p>
+    <p>56126, Italy</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Welcome! I am a N3AS fellow at UC Berkeley working on
+Welcome! I am a postdoc at Scuola Normale Superiore working on
 modeling the **gravitational waves** emitted by compact binary coalescences.
 I am the main maintainer of <a href="https://teobresums.bitbucket.io">teobresums</a>,
 an open-source waveform model based on the **effective-one-body formalism**.
