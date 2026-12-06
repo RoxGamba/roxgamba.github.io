@@ -41,11 +41,11 @@ often depends on how well la Vecchia Signora is doing.
 
 On this website you will learn about me and my work.
 To start:
+
 - Check out my [publications](/publications) page for a list of my papers;
 - Visit my [blog](/blog) for posts about my research, outreach activities, and more;
 - Get inspired by the [music](https://open.spotify.com/playlist/3ji5L19X3AeaHeUG3RPfIN?si=zAM65KG3TRCysM7k1YJemA)
   I sneaked into the acknowledgments of my papers.
-
 
 If you are interested in what I do and would like to contact me, feel free
 to drop me an email or message me on Twitter!

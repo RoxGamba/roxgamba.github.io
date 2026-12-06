@@ -18,7 +18,7 @@ during this time of the year.
 
 Yes, of course, I could have worked on that one paper that I have been putting off for months now (it haunts me),
 or cleaned my apartment (it's a mess), or called my family back home (I should do that more often).
-But honestly, none of the above sounded __particularly__ appealing. No real work allowed during the Holidays, right? And while my apartment
+But honestly, none of the above sounded **particularly** appealing. No real work allowed during the Holidays, right? And while my apartment
 is chaotic, it is also functional, and one should never perturb the unstable equilibrium point! Finally, whenever I call home my mom tells me I look tired, I gained weight, I am getting wrinkles, or all of the above. [She is right of course, but it still hurts](https://www.youtube.com/watch?v=egZoi_H_UYY).
 
 So, instead, I decided to enjoy my alone time by doing something that always feels great: waste an afternoon "productively", by
@@ -36,7 +36,7 @@ Pretty cool huh?! They already have found applications in many fields of physics
 a while ago](https://arxiv.org/abs/2212.06103).
 
 So yeah, I decided to give it a try. And as a physicist, whenever I want to learn something new, I like to have a project in mind to apply it to.
-In my day-to-day research, I very often have to deal with systems of ODEs, be it when computing the stellar structure of neutron stars, or when evaluating the orbital evolution of binary systems under the effect of gravitational wave emission. 
+In my day-to-day research, I very often have to deal with systems of ODEs, be it when computing the stellar structure of neutron stars, or when evaluating the orbital evolution of binary systems under the effect of gravitational wave emission.
 But those problems are complicated, and I wanted to start simple.
 So, I went back to the most common, most basic system that any respectable scientist should know all about: **the 1D harmonic oscillator**.
 
@@ -65,13 +65,13 @@ where $$x$$ is the position of the oscillator, $$v$$ its velocity, and $$ \omega
 The solution is simple and well known (left as an exercise to the reader!), so it is very easy to check if the PINN is working correctly.
 
 Two notes:
-1. I think that this is not the most efficient formulation of the problem for a PINN: it would probably be easier for the network to try and learn the second order ODE
-\begin{equation}
-\frac{d^2 x}{dt^2} + \omega^2 x = 0
-\end{equation}
-instead of the coupled first order system. But I wanted to try something a bit closer to the real problems I usually deal with.
-2. In principle, there are two way to go at this problem: either have the network learn to solve the ODEs for fixed $$\omega$$, or have it learn to solve the ODEs for any $$\omega$$ (i.e., have $$\omega$$ as an input parameter). The latter is obviously more powerful, but also more challenging because the network has to learn a family of solutions instead of just one. This post will most likely focus only on the fixed-omega case, but I might try to extend it in a future post. Or not, who knows!
 
+1. I think that this is not the most efficient formulation of the problem for a PINN: it would probably be easier for the network to try and learn the second order ODE
+   \begin{equation}
+   \frac{d^2 x}{dt^2} + \omega^2 x = 0
+   \end{equation}
+   instead of the coupled first order system. But I wanted to try something a bit closer to the real problems I usually deal with.
+2. In principle, there are two way to go at this problem: either have the network learn to solve the ODEs for fixed $$\omega$$, or have it learn to solve the ODEs for any $$\omega$$ (i.e., have $$\omega$$ as an input parameter). The latter is obviously more powerful, but also more challenging because the network has to learn a family of solutions instead of just one. This post will most likely focus only on the fixed-omega case, but I might try to extend it in a future post. Or not, who knows!
 
 Having said all of the above, I proceeded to prompt ChatGPT (the free version, of course) with the following:
 
@@ -85,7 +85,7 @@ Please provide the full code, including the training loop and an example of how 
 ```
 
 As you can imagine, the first few attempts were... less than stellar. The code was bugged and/or incomplete. It did, however, provide a pretty decent starting point. After a few iterations of prompting, debugging and refining, I finally got an implementation that would run without errors. Hooray!
-Here comes the catch though: I quickly realized that __running__ and __working correctly__, when dealing with neural networks, are two **very** different things. The model, while it did train, we not **learning** to solve the ODEs. It reminded me a little bit of my own attempts at doing pull-ups at the gym.
+Here comes the catch though: I quickly realized that **running** and **working correctly**, when dealing with neural networks, are two **very** different things. The model, while it did train, we not **learning** to solve the ODEs. It reminded me a little bit of my own attempts at doing pull-ups at the gym.
 Anyways, ChatGPT was not much help at this point: it would just repeat that I should train for more epochs, or adjust the learning rate, or change the architecture, mentioning that "experimentation is key when working with neural networks". Thanks, I guess?
 
 After a few hours of tinkering, I finally managed to get a model that would go from the initial conditions to a reasonable solution.
