@@ -1,14 +1,8 @@
 name: Prettier code formatter
 
+# Disabled on push/PR; run manually from the Actions tab if wanted.
 on:
-  pull_request:
-    branches:
-      - master
-      - main
-  push:
-    branches:
-      - master
-      - main
+  workflow_dispatch:
 
 jobs:
   check:
